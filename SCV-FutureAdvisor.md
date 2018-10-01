@@ -1,0 +1,1 @@
+This wiki attempt to gather information util for scv/futureadvisor users such as links to confluence, code snippes, tips from our shared channels (#engineering-ba) or on FA, experiences using docker, best practices on ruby, list of gurus on ruby.
